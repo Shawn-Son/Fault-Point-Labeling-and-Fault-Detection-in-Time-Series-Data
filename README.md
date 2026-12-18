@@ -2,16 +2,6 @@
 
 ### A project focused on detecting fault points in real-time within time series data from heat treatment processes using machine learning techniques.
 
-## Table of Contents
-1. [Problem Definition](#problem-definition)
-2. [Data Description](#data-description)
-3. [Data Preprocessing](#data-preprocessing)
-4. [Modeling and Prediction](#modeling-and-prediction)
-5. [Evaluation and Analysis](#evaluation-and-analysis)
-6. [My Contribution](#my-contribution)
-7. [Limitations & Future Work](#limitations--future-work)
-8. [Contact](#contact)
-
 ## Problem Definition
 
 ### 1. Background
@@ -106,12 +96,3 @@ I, Minhyeok Son, was primarily responsible for the **Modeling and Prediction** a
 - **Data Quality:** Addressing possible sensor errors, additional noise reduction, and handling extreme outliers could enhance model reliability.
 - **Real-Time Deployment:** Future work includes integrating the trained model into an actual manufacturing environment for real-time defect detection and automated process feedback.
 - **Explainability:** Continued work on interpretable AI (e.g., causal inference, process-level explanations) is planned to assist plant operators with root-cause analysis.
-
----
-
-## Contact
-
-For any questions or collaboration opportunities, feel free to contact me:
-
-**Minhyeok Son**  
-Email: shawn22587@gmail.com  
